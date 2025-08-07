@@ -1,0 +1,16 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+/* Container principal da aplicação */
+#root {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Conteúdo que vai crescer e empurrar o footer pra baixo */
+.main-content {
+  flex: 1;
+}

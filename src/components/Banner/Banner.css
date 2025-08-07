@@ -1,0 +1,12 @@
+.banner {
+    background-color: rgb(42, 165, 149);
+    background-size: cover;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.7);
+    font-size: 2.5rem;
+    font-weight: bold;
+  }
